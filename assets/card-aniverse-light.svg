@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="436" height="140" viewBox="0 0 436 140" role="img" aria-label="Aniverse Nexus — Web3 Trading Card Game &amp; Battle Engine">
+  <style>
+    .sans { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif; }
+    .mono { font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; }
+  </style>
+
+  <!-- Outer card -->
+  <rect x="0.5" y="0.5" width="435" height="139" rx="10" fill="#F8FAFC" stroke="#E2E8F0" />
+
+  <!-- Top header row -->
+  <text x="20" y="34" class="sans" font-size="16" font-weight="700" fill="#0F172A" letter-spacing="-0.02em">Aniverse Nexus</text>
+  <text x="20" y="53" class="sans" font-size="12" fill="#475569">Web3 Trading Card Game &amp; Battle Engine</text>
+
+  <!-- Status pill (top-right) -->
+  <rect x="328" y="18" width="88" height="22" rx="11" fill="#EFF6FF" stroke="#BFDBFE" stroke-width="1" />
+  <circle cx="340" cy="29" r="3" fill="#2563EB" />
+  <text x="349" y="32.5" class="mono" font-size="10" font-weight="600" fill="#2563EB">TEAM LEAD</text>
+
+  <!-- Connecting flow arrows -->
+  <line x1="134" y1="97" x2="157" y2="97" stroke="#CBD5E1" stroke-width="1.5" />
+  <polygon points="160,97 154,93.5 154,100.5" fill="#2563EB" />
+
+  <line x1="275" y1="97" x2="298" y2="97" stroke="#CBD5E1" stroke-width="1.5" />
+  <polygon points="301,97 295,93.5 295,100.5" fill="#2563EB" />
+
+  <!-- Pipeline nodes -->
+  
+  <rect x="20" y="78" width="114" height="38" rx="7" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1" />
+  <text x="77" y="94" text-anchor="middle" class="sans" font-size="11" font-weight="600" fill="#0F172A">Solidity EVM</text>
+  <text x="77" y="108" text-anchor="middle" class="mono" font-size="9.5" fill="#475569">Polkadot AssetHub</text>
+  <rect x="161" y="78" width="114" height="38" rx="7" fill="#EFF6FF" stroke="#BFDBFE" stroke-width="1" />
+  <text x="218" y="94" text-anchor="middle" class="sans" font-size="11" font-weight="600" fill="#2563EB">Gacha &amp; Deck</text>
+  <text x="218" y="108" text-anchor="middle" class="mono" font-size="9.5" fill="#475569">48 Cards · ERC</text>
+  <rect x="302" y="78" width="114" height="38" rx="7" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1" />
+  <text x="359" y="94" text-anchor="middle" class="sans" font-size="11" font-weight="600" fill="#0F172A">Battle Engine</text>
+  <text x="359" y="108" text-anchor="middle" class="mono" font-size="9.5" fill="#475569">Next.js · ethers</text>
+</svg>

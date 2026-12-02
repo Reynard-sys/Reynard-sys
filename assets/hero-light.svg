@@ -1,0 +1,92 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="240" viewBox="0 0 900 240" role="img" aria-label="Reynard John Rabanal — Full-Stack Software Engineer and AI Product Engineer">
+  <defs>
+    <clipPath id="heroClip-light">
+      <rect x="0.5" y="0.5" width="899" height="239" rx="12" />
+    </clipPath>
+  </defs>
+  <style>
+    .sans { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif; }
+    .mono { font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; }
+    @keyframes pulse {
+      0%, 100% { opacity: 1; }
+      50% { opacity: 0.35; }
+    }
+    .dot-pulse { animation: pulse 2.6s ease-in-out infinite; }
+  </style>
+
+  <g clip-path="url(#heroClip-light)">
+    <!-- Base card -->
+    <rect x="0" y="0" width="900" height="240" fill="#F8FAFC" />
+
+    <!-- Right-side architectural blueprint panel -->
+    <rect x="590" y="0" width="310" height="240" fill="#FFFFFF" />
+    <line x1="600" y1="1" x2="600" y2="239" stroke="#EEF2F6" stroke-width="1" />
+    <line x1="628" y1="1" x2="628" y2="239" stroke="#EEF2F6" stroke-width="1" />
+    <line x1="656" y1="1" x2="656" y2="239" stroke="#EEF2F6" stroke-width="1" />
+    <line x1="684" y1="1" x2="684" y2="239" stroke="#EEF2F6" stroke-width="1" />
+    <line x1="712" y1="1" x2="712" y2="239" stroke="#EEF2F6" stroke-width="1" />
+    <line x1="740" y1="1" x2="740" y2="239" stroke="#EEF2F6" stroke-width="1" />
+    <line x1="768" y1="1" x2="768" y2="239" stroke="#EEF2F6" stroke-width="1" />
+    <line x1="796" y1="1" x2="796" y2="239" stroke="#EEF2F6" stroke-width="1" />
+    <line x1="824" y1="1" x2="824" y2="239" stroke="#EEF2F6" stroke-width="1" />
+    <line x1="852" y1="1" x2="852" y2="239" stroke="#EEF2F6" stroke-width="1" />
+    <line x1="880" y1="1" x2="880" y2="239" stroke="#EEF2F6" stroke-width="1" />
+    <line x1="590" y1="28" x2="899" y2="28" stroke="#EEF2F6" stroke-width="1" />
+    <line x1="590" y1="56" x2="899" y2="56" stroke="#EEF2F6" stroke-width="1" />
+    <line x1="590" y1="84" x2="899" y2="84" stroke="#EEF2F6" stroke-width="1" />
+    <line x1="590" y1="112" x2="899" y2="112" stroke="#EEF2F6" stroke-width="1" />
+    <line x1="590" y1="140" x2="899" y2="140" stroke="#EEF2F6" stroke-width="1" />
+    <line x1="590" y1="168" x2="899" y2="168" stroke="#EEF2F6" stroke-width="1" />
+    <line x1="590" y1="196" x2="899" y2="196" stroke="#EEF2F6" stroke-width="1" />
+    <line x1="590" y1="0" x2="590" y2="240" stroke="#E2E8F0" stroke-width="1" />
+
+    <!-- Left column: Editorial Identity -->
+    <!-- Availability status pill -->
+    <rect x="36" y="28" width="234" height="26" rx="13" fill="#ECFDF5" stroke="#A7F3D0" stroke-width="1" />
+    <circle cx="51" cy="41" r="3.8" fill="#059669" class="dot-pulse" />
+    <text x="63" y="45" class="mono" font-size="10.8" font-weight="600" fill="#059669">AVAILABLE · REMOTE &amp; FREELANCE</text>
+
+    <!-- Name -->
+    <text x="36" y="100" class="sans" font-size="34" font-weight="700" fill="#0F172A" letter-spacing="-0.03em">Reynard John Rabanal</text>
+
+    <!-- Primary role -->
+    <text x="36" y="129" class="sans" font-size="16" font-weight="600" fill="#2563EB" letter-spacing="-0.01em">Full-Stack Software Engineer · AI Product Engineer</text>
+
+    <!-- Crisp 2-line human summary -->
+    <text x="36" y="162" class="sans" font-size="13.5" fill="#475569">Building production web apps, Gemini/CV pipelines, and desktop tools.</text>
+    <text x="36" y="182" class="sans" font-size="13.5" fill="#475569">Manila (UTC+8) · BSIT @ PUP · Frontend Contributor @ GDG-PUP</text>
+
+    <!-- Bottom metadata bar -->
+    <text x="36" y="214" class="mono" font-size="11" fill="#64748B">reynard-dev.vercel.app  ·  snappystrip.app  ·  reynard.john.rabanal@gmail.com</text>
+
+    <!-- Right panel: Verified Engineering Telemetry Card -->
+    <rect x="614" y="22" width="262" height="196" rx="10" fill="#F8FAFC" stroke="#E2E8F0" stroke-width="1" />
+
+    <!-- Card header -->
+    <text x="632" y="46" class="mono" font-size="10.5" font-weight="600" fill="#64748B">SHIPPED SIGNALS</text>
+    <circle cx="858" cy="42" r="3" fill="#2563EB" />
+    <line x1="632" y1="58" x2="860" y2="58" stroke="#E2E8F0" stroke-width="1" />
+
+    <!-- Row 1: SnappyStrip organic search -->
+    <text x="632" y="84" class="sans" font-size="12" font-weight="600" fill="#0F172A">SnappyStrip (Prod)</text>
+    <text x="860" y="84" text-anchor="end" class="mono" font-size="12" font-weight="700" fill="#059669">368 clicks</text>
+    <text x="632" y="100" class="mono" font-size="10.5" fill="#475569">468 Google impressions · week 1 SEO</text>
+
+    <line x1="632" y1="113" x2="860" y2="113" stroke="#E2E8F0" stroke-width="1" />
+
+    <!-- Row 2: GitHub output -->
+    <text x="632" y="137" class="sans" font-size="12" font-weight="600" fill="#0F172A">GitHub Velocity</text>
+    <text x="860" y="137" text-anchor="end" class="mono" font-size="12" font-weight="700" fill="#2563EB">928 / yr</text>
+    <text x="632" y="153" class="mono" font-size="10.5" fill="#475569">161 active days · Next.js / TS / Python</text>
+
+    <line x1="632" y1="166" x2="860" y2="166" stroke="#E2E8F0" stroke-width="1" />
+
+    <!-- Row 3: Academic -->
+    <text x="632" y="189" class="sans" font-size="12" font-weight="600" fill="#0F172A">PUP Manila · BSIT</text>
+    <text x="860" y="189" text-anchor="end" class="mono" font-size="12" font-weight="700" fill="#0F172A">1.18 GWA</text>
+    <text x="632" y="205" class="mono" font-size="10.5" fill="#475569">President's Lister · 2023–2026</text>
+  </g>
+
+  <!-- Crisp outer border -->
+  <rect x="0.5" y="0.5" width="899" height="239" rx="12" fill="none" stroke="#E2E8F0" stroke-width="1" />
+</svg>

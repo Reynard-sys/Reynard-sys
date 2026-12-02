@@ -15,13 +15,13 @@ jobs:
   generate:
     runs-on: ubuntu-latest
     steps:
-      - name: Generate snake SVGs
+      - name: Generate Editorial Engineering cobalt snake SVGs
         uses: Platane/snk@v3
         with:
           github_user_name: Reynard-sys
           outputs: |
-            dist/github-contribution-grid-snake.svg?palette=github-light
-            dist/github-contribution-grid-snake-dark.svg?palette=github-dark
+            dist/github-contribution-grid-snake.svg?palette=github-light&color_snake=2563EB&color_dots=F1F5F9,BFDBFE,60A5FA,2563EB,1E40AF
+            dist/github-contribution-grid-snake-dark.svg?palette=github-dark&color_snake=10B981&color_dots=161B22,172554,1D4ED8,3B82F6,60A5FA
 
       - name: Publish snake SVGs
         uses: crazy-max/ghaction-github-pages@v4
