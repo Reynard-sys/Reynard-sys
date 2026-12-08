@@ -22,7 +22,7 @@
 
   <!-- LEFT PANEL: Contribution Activity -->
   <text x="32" y="38" class="sans" font-size="14" font-weight="600" fill="#F1F5F9" letter-spacing="-0.01em">Engineering Cadence</text>
-  <text x="528" y="38" text-anchor="end" class="mono" font-size="11" fill="#64748B">Last 12 months · 2026-12-07</text>
+  <text x="528" y="38" text-anchor="end" class="mono" font-size="11" fill="#64748B">Last 12 months · 2026-12-08</text>
 
   <!-- KPI Row (tabular mono values) -->
   <text x="32" y="76" class="mono" font-size="24" font-weight="700" fill="#F1F5F9">923</text>
@@ -31,7 +31,7 @@
   <text x="168" y="76" class="mono" font-size="24" font-weight="700" fill="#F1F5F9">161</text>
   <text x="168" y="94" class="sans" font-size="11" fill="#94A3B8">Active days</text>
 
-  <text x="292" y="76" class="mono" font-size="24" font-weight="700" fill="#10B981">1d</text>
+  <text x="292" y="76" class="mono" font-size="24" font-weight="700" fill="#10B981">0d</text>
   <text x="292" y="94" class="sans" font-size="11" fill="#94A3B8">Current streak</text>
 
   <text x="418" y="76" class="mono" font-size="24" font-weight="700" fill="#3B82F6">10d</text>
