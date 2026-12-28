@@ -1,110 +1,175 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="900" height="232" viewBox="0 0 900 232" role="img" aria-label="GitHub engineering activity and language distribution for Reynard-sys">
-  <defs>
-    <linearGradient id="areaGrad-light" x1="0" y1="0" x2="0" y2="1">
-      <stop offset="0%" stop-color="#2563EB" stop-opacity="0.22" />
-      <stop offset="100%" stop-color="#2563EB" stop-opacity="0.0" />
-    </linearGradient>
-    <clipPath id="barClip-light">
-      <rect x="588" y="74" width="280" height="10" rx="5" />
-    </clipPath>
-  </defs>
-
-  <style>
-    .sans { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif; }
-    .mono { font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; }
-  </style>
-
-  <!-- Outer frame -->
-  <rect x="0.5" y="0.5" width="899" height="231" rx="12" fill="#F8FAFC" stroke="#E2E8F0" />
-
-  <!-- Vertical divider between left activity panel and right language panel -->
-  <line x1="560" y1="24" x2="560" y2="208" stroke="#E2E8F0" stroke-width="1" />
-
-  <!-- LEFT PANEL: Contribution Activity -->
-  <text x="32" y="38" class="sans" font-size="14" font-weight="600" fill="#0F172A" letter-spacing="-0.01em">Engineering Cadence</text>
-  <text x="528" y="38" text-anchor="end" class="mono" font-size="11" fill="#64748B">Last 12 months · 2026-12-27</text>
-
-  <!-- KPI Row (tabular mono values) -->
-  <text x="32" y="76" class="mono" font-size="24" font-weight="700" fill="#0F172A">1,075</text>
-  <text x="32" y="94" class="sans" font-size="11" fill="#475569">Contributions</text>
-
-  <text x="168" y="76" class="mono" font-size="24" font-weight="700" fill="#0F172A">175</text>
-  <text x="168" y="94" class="sans" font-size="11" fill="#475569">Active days</text>
-
-  <text x="292" y="76" class="mono" font-size="24" font-weight="700" fill="#059669">7d</text>
-  <text x="292" y="94" class="sans" font-size="11" fill="#475569">Current streak</text>
-
-  <text x="418" y="76" class="mono" font-size="24" font-weight="700" fill="#2563EB">10d</text>
-  <text x="418" y="94" class="sans" font-size="11" fill="#475569">Best streak</text>
-
-  <!-- Subtle horizontal gridlines for monthly curve -->
-  <line x1="32" y1="120" x2="528" y2="120" stroke="#F1F5F9" stroke-width="1" stroke-dasharray="3 3" />
-  <line x1="32" y1="153" x2="528" y2="153" stroke="#F1F5F9" stroke-width="1" stroke-dasharray="3 3" />
-  <line x1="32" y1="186" x2="528" y2="186" stroke="#E2E8F0" stroke-width="1" />
-
-  <!-- Smooth contribution area & curve -->
-  <path d="M 32.0 170.0 C 39.5 165.9, 62.1 150.4, 77.1 145.6 C 92.1 140.7, 107.2 136.8, 122.2 141.0 C 137.2 145.1, 152.2 164.1, 167.3 170.4 C 182.3 176.7, 197.3 182.9, 212.4 178.8 C 227.4 174.6, 242.4 154.5, 257.5 145.6 C 272.5 136.7, 287.5 124.0, 302.5 125.3 C 317.6 126.7, 332.6 146.8, 347.6 153.6 C 362.7 160.3, 377.7 163.9, 392.7 165.8 C 407.8 167.7, 422.8 168.9, 437.8 165.0 C 452.8 161.1, 467.9 150.0, 482.9 142.5 C 497.9 135.0, 520.5 123.8, 528.0 120.0 L 528.0 186 L 32.0 186 Z" fill="url(#areaGrad-light)" />
-  <path d="M 32.0 170.0 C 39.5 165.9, 62.1 150.4, 77.1 145.6 C 92.1 140.7, 107.2 136.8, 122.2 141.0 C 137.2 145.1, 152.2 164.1, 167.3 170.4 C 182.3 176.7, 197.3 182.9, 212.4 178.8 C 227.4 174.6, 242.4 154.5, 257.5 145.6 C 272.5 136.7, 287.5 124.0, 302.5 125.3 C 317.6 126.7, 332.6 146.8, 347.6 153.6 C 362.7 160.3, 377.7 163.9, 392.7 165.8 C 407.8 167.7, 422.8 168.9, 437.8 165.0 C 452.8 161.1, 467.9 150.0, 482.9 142.5 C 497.9 135.0, 520.5 123.8, 528.0 120.0" fill="none" stroke="#2563EB" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
-
-  <!-- Data points & month labels -->
-  
-  <circle cx="32.0" cy="170.0" r="2.2" fill="#2563EB" />
-  <text x="32.0" y="206" text-anchor="middle" class="mono" font-size="10" fill="#64748B">Jan</text>
-  <circle cx="77.1" cy="145.6" r="2.2" fill="#2563EB" />
-  
-  <circle cx="122.2" cy="141.0" r="2.2" fill="#2563EB" />
-  <text x="122.2" y="206" text-anchor="middle" class="mono" font-size="10" fill="#64748B">Mar</text>
-  <circle cx="167.3" cy="170.4" r="2.2" fill="#2563EB" />
-  
-  <circle cx="212.4" cy="178.8" r="2.2" fill="#2563EB" />
-  <text x="212.4" y="206" text-anchor="middle" class="mono" font-size="10" fill="#64748B">May</text>
-  <circle cx="257.5" cy="145.6" r="2.2" fill="#2563EB" />
-  
-  <circle cx="302.5" cy="125.3" r="2.2" fill="#2563EB" />
-  <text x="302.5" y="206" text-anchor="middle" class="mono" font-size="10" fill="#64748B">Jul</text>
-  <circle cx="347.6" cy="153.6" r="2.2" fill="#2563EB" />
-  
-  <circle cx="392.7" cy="165.8" r="2.2" fill="#2563EB" />
-  <text x="392.7" y="206" text-anchor="middle" class="mono" font-size="10" fill="#64748B">Sep</text>
-  <circle cx="437.8" cy="165.0" r="2.2" fill="#2563EB" />
-  
-  <circle cx="482.9" cy="142.5" r="2.2" fill="#2563EB" />
-  <text x="482.9" y="206" text-anchor="middle" class="mono" font-size="10" fill="#64748B">Nov</text>
-  <circle cx="528.0" cy="120.0" r="3.5" fill="#059669" />
-  <text x="528.0" y="206" text-anchor="middle" class="mono" font-size="10" fill="#64748B">Dec</text>
-
-  <!-- Peak month callout -->
-  <text x="490.0" y="114.0" text-anchor="middle" class="mono" font-size="10" font-weight="600" fill="#059669">Peak: 173</text>
-
-  <!-- RIGHT PANEL: Language Footprint -->
-  <text x="588" y="38" class="sans" font-size="14" font-weight="600" fill="#0F172A" letter-spacing="-0.01em">Primary Codebase</text>
-  <text x="588" y="57" class="sans" font-size="11.5" fill="#475569">Public non-fork repositories</text>
-
-  <!-- Stacked proportional bar -->
-  <rect x="588" y="74" width="280" height="10" rx="5" fill="#E2E8F0" />
-  <g clip-path="url(#barClip-light)">
-    <rect x="588.0" y="74" width="170.6" height="10" fill="#3178C6" />
-    <rect x="760.6" y="74" width="67.3" height="10" fill="#EAB308" />
-    <rect x="829.9" y="74" width="14.6" height="10" fill="#0175C2" />
-    <rect x="846.5" y="74" width="13.5" height="10" fill="#0EA5E9" />
-    <rect x="862.0" y="74" width="4.0" height="10" fill="#3776AB" />
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 260" width="900" height="260" role="img" aria-labelledby="title desc">
+<title id="title">Monthly GitHub contributions through Dec 28, 2026</title>
+<desc id="desc">1,134 contributions on 172 days. Jan 42, Feb 106, Mar 118, Apr 41, May 19, Jun 106, Jul 159, Aug 85, Sep 53, Oct 55, Nov 114, Dec 236.</desc>
+<style>
+  .small{display:none}
+  @media(max-width:600px){.small{display:inline}.large{display:none}}
+</style>
+<rect width="900" height="260" rx="14" fill="#edfbff"/>
+<g fill="#1b1136" font-family="system-ui, sans-serif">
+  <g class="large">
+    <text x="24" y="65" font-size="48" font-weight="800">1,134</text>
+    <text x="25" y="93" font-size="22">Contributions</text>
+    <text x="24" y="159" font-size="48" font-weight="800">172</text>
+    <text x="25" y="187" font-size="22">Active days</text>
+    <text x="25" y="235" font-size="17">As of Dec 28, 2026</text>
   </g>
+  <g class="small">
+    <text x="22" y="76" font-size="65" font-weight="800">1,134</text>
+    <text x="22" y="112" font-size="28" font-weight="600">Contributions</text>
+    <text x="22" y="196" font-size="65" font-weight="800">172</text>
+    <text x="22" y="232" font-size="28" font-weight="600">Active days</text>
+  </g>
+  <path d="M227 22V236" stroke="#2456b7" opacity=".35"/>
+  <path d="M264 179C291 179 291 153 318 153C345 153 345 148 372 148C399 148 399 179 426 179C453 179 453 188 480 188C507 188 507 153 534 153C561 153 561 131 588 131C615 131 615 161 642 161C669 161 669 174 696 174C723 174 723 174 750 174C777 174 777 150 804 150C831 150 831 100 858 100V202H264Z" fill="#60d3fa" opacity=".8"/>
+  <path d="M264 179C291 179 291 153 318 153C345 153 345 148 372 148C399 148 399 179 426 179C453 179 453 188 480 188C507 188 507 153 534 153C561 153 561 131 588 131C615 131 615 161 642 161C669 161 669 174 696 174C723 174 723 174 750 174C777 174 777 150 804 150C831 150 831 100 858 100" fill="none" stroke="#2456b7" stroke-width="3.5"/>
+  <g transform="translate(858 8) scale(.16)"><g transform="rotate(-7 0 240)" stroke="#1b1136" stroke-width="3.6" stroke-linejoin="round" stroke-linecap="round">
+    <path d="M-151 245L-83 102L0 48L101 116L161 249M-92 251L0 50L119 258M-11 260L105 122L143 254M-83 100L38 268" fill="none" stroke-width="2.4"/>
+    <path d="M0 68V8" stroke-width="6"/><circle cy="8" r="5" fill="#ffc44a"/>
+    <path d="M2 12C33-1 43 30 86 17L69 34L80 46C46 56 36 32 2 47Z" fill="#22192e"/>
+    <g transform="translate(33 29) scale(0.078)" fill="#fff1dc" stroke="none">
+    <path stroke="#fff1dc" stroke-linecap="round" stroke-width="26" d="M-170 150L170 -20M170 150L-170 -20"/>
+    <path d="M-150 -170L-52 -96C-20 -108 20 -108 52 -96L150 -170C158 -84 142 -30 112 6C104 56 52 96 26 162C14 180 -14 180 -26 162C-52 96 -104 56 -112 6C-142 -30 -158 -84 -150 -170Z"/>
+    <path fill="#341527" d="M-128-128L-72-82L-112-42ZM128-128L72-82L112-42ZM-92-20L-26 24C-40 56-84 40-92-20ZM92-20L26 24C40 56 84 40 92-20ZM-18 124H18L0 150Z"/>
+  </g>
+    <g transform="translate(105 128) scale(0.7)">
+      <path d="M-5-17H5L8 268H-8Z" fill="#5b3240"/>
+      <path d="M-15-6H15L10 5H-10Z" fill="#cd1734"/>
+      <path d="M-16-6H16" stroke="#ffc44a" stroke-width="3"/>
+      <path d="M-73 9H74" stroke-width="9"/><path d="M-73 8H74" stroke="#5b3240" stroke-width="4"/>
+      <path d="M-64 9H66Q23 82 67 153Q-6 137-64 157Q-114 92-64 9Z" fill="#cd1734"/>
+      <path d="M-61 11H62Q51 30 49 52Q11 25-80 55Z" fill="#fb3a3a" stroke="none"/>
+      <path d="M-84 110Q-35 143 49 110L62 149Q-1 133-63 154Z" fill="#93112c" stroke="none"/>
+      <path d="M-52 11q-44 74 0 137" fill="none" stroke="#71132a" stroke-width="1.4" opacity=".58"/><path d="M-26 11q-44 74 0 137" fill="none" stroke="#71132a" stroke-width="1.4" opacity=".58"/><path d="M0 11q-44 74 0 137" fill="none" stroke="#71132a" stroke-width="1.4" opacity=".58"/><path d="M26 11q-44 74 0 137" fill="none" stroke="#71132a" stroke-width="1.4" opacity=".58"/><path d="M52 11q-44 74 0 137" fill="none" stroke="#71132a" stroke-width="1.4" opacity=".58"/>
+      <path d="M-68 20H59M-68 147Q-5 130 60 144" stroke="#ffc44a" stroke-width="2" fill="none"/>
+      <g transform="translate(-18 79) scale(0.27)" fill="#fff1dc" stroke="none">
+    <path stroke="#fff1dc" stroke-linecap="round" stroke-width="26" d="M-170 150L170 -20M170 150L-170 -20"/>
+    <path d="M-150 -170L-52 -96C-20 -108 20 -108 52 -96L150 -170C158 -84 142 -30 112 6C104 56 52 96 26 162C14 180 -14 180 -26 162C-52 96 -104 56 -112 6C-142 -30 -158 -84 -150 -170Z"/>
+    <path fill="#341527" d="M-128-128L-72-82L-112-42ZM128-128L72-82L112-42ZM-92-20L-26 24C-40 56-84 40-92-20ZM92-20L26 24C40 56 84 40 92-20ZM-18 124H18L0 150Z"/>
+  </g>
+    </g><g transform="translate(-84 107) scale(0.79)">
+      <path d="M-5-17H5L8 268H-8Z" fill="#5b3240"/>
+      <path d="M-15-6H15L10 5H-10Z" fill="#cd1734"/>
+      <path d="M-16-6H16" stroke="#ffc44a" stroke-width="3"/>
+      <path d="M-73 9H74" stroke-width="9"/><path d="M-73 8H74" stroke="#5b3240" stroke-width="4"/>
+      <path d="M-64 9H66Q23 82 67 153Q-6 137-64 157Q-114 92-64 9Z" fill="#cd1734"/>
+      <path d="M-61 11H62Q51 30 49 52Q11 25-80 55Z" fill="#fb3a3a" stroke="none"/>
+      <path d="M-84 110Q-35 143 49 110L62 149Q-1 133-63 154Z" fill="#93112c" stroke="none"/>
+      <path d="M-52 11q-44 74 0 137" fill="none" stroke="#71132a" stroke-width="1.4" opacity=".58"/><path d="M-26 11q-44 74 0 137" fill="none" stroke="#71132a" stroke-width="1.4" opacity=".58"/><path d="M0 11q-44 74 0 137" fill="none" stroke="#71132a" stroke-width="1.4" opacity=".58"/><path d="M26 11q-44 74 0 137" fill="none" stroke="#71132a" stroke-width="1.4" opacity=".58"/><path d="M52 11q-44 74 0 137" fill="none" stroke="#71132a" stroke-width="1.4" opacity=".58"/>
+      <path d="M-68 20H59M-68 147Q-5 130 60 144" stroke="#ffc44a" stroke-width="2" fill="none"/>
+      <g transform="translate(-18 79) scale(0.27)" fill="#fff1dc" stroke="none">
+    <path stroke="#fff1dc" stroke-linecap="round" stroke-width="26" d="M-170 150L170 -20M170 150L-170 -20"/>
+    <path d="M-150 -170L-52 -96C-20 -108 20 -108 52 -96L150 -170C158 -84 142 -30 112 6C104 56 52 96 26 162C14 180 -14 180 -26 162C-52 96 -104 56 -112 6C-142 -30 -158 -84 -150 -170Z"/>
+    <path fill="#341527" d="M-128-128L-72-82L-112-42ZM128-128L72-82L112-42ZM-92-20L-26 24C-40 56-84 40-92-20ZM92-20L26 24C40 56 84 40 92-20ZM-18 124H18L0 150Z"/>
+  </g>
+    </g><g transform="translate(0 65) scale(1.07)">
+      <path d="M-5-17H5L8 268H-8Z" fill="#5b3240"/>
+      <path d="M-15-6H15L10 5H-10Z" fill="#cd1734"/>
+      <path d="M-16-6H16" stroke="#ffc44a" stroke-width="3"/>
+      <path d="M-73 9H74" stroke-width="9"/><path d="M-73 8H74" stroke="#5b3240" stroke-width="4"/>
+      <path d="M-64 9H66Q23 82 67 153Q-6 137-64 157Q-114 92-64 9Z" fill="#cd1734"/>
+      <path d="M-61 11H62Q51 30 49 52Q11 25-80 55Z" fill="#fb3a3a" stroke="none"/>
+      <path d="M-84 110Q-35 143 49 110L62 149Q-1 133-63 154Z" fill="#93112c" stroke="none"/>
+      <path d="M-52 11q-44 74 0 137" fill="none" stroke="#71132a" stroke-width="1.4" opacity=".58"/><path d="M-26 11q-44 74 0 137" fill="none" stroke="#71132a" stroke-width="1.4" opacity=".58"/><path d="M0 11q-44 74 0 137" fill="none" stroke="#71132a" stroke-width="1.4" opacity=".58"/><path d="M26 11q-44 74 0 137" fill="none" stroke="#71132a" stroke-width="1.4" opacity=".58"/><path d="M52 11q-44 74 0 137" fill="none" stroke="#71132a" stroke-width="1.4" opacity=".58"/>
+      <path d="M-68 20H59M-68 147Q-5 130 60 144" stroke="#ffc44a" stroke-width="2" fill="none"/>
+      <g transform="translate(-18 79) scale(0.27)" fill="#fff1dc" stroke="none">
+    <path stroke="#fff1dc" stroke-linecap="round" stroke-width="26" d="M-170 150L170 -20M170 150L-170 -20"/>
+    <path d="M-150 -170L-52 -96C-20 -108 20 -108 52 -96L150 -170C158 -84 142 -30 112 6C104 56 52 96 26 162C14 180 -14 180 -26 162C-52 96 -104 56 -112 6C-142 -30 -158 -84 -150 -170Z"/>
+    <path fill="#341527" d="M-128-128L-72-82L-112-42ZM128-128L72-82L112-42ZM-92-20L-26 24C-40 56-84 40-92-20ZM92-20L26 24C40 56 84 40 92-20ZM-18 124H18L0 150Z"/>
+  </g>
+    </g>
+    <path d="M-119 245L-139 172M-92 238L-117 191M54 251L57 174M110 251L153 185" fill="none" stroke-width="2"/>
+    <path d="M51 268V223H126V257" fill="#5b3240"/>
+    <rect x="58" y="229" width="11" height="18" rx="4" fill="#ffc44a"/><rect x="74" y="229" width="11" height="18" rx="4" fill="#ffc44a"/><rect x="90" y="229" width="11" height="18" rx="4" fill="#ffc44a"/><rect x="106" y="229" width="11" height="18" rx="4" fill="#ffc44a"/>
+    <path d="M44 222H132L124 214H50Z" fill="#ffc44a"/>
+    <path d="M102 263Q155 255 166 209Q186 262 117 288" fill="#f45724"/>
+    <path d="M150 233L166 209Q175 223 166 244L160 236L156 245Z" fill="#fff1dc" stroke-width="2"/>
+    <path d="M-154 214Q-40 281 140 236Q110 326 49 344H-72Q-121 329-154 214Z" fill="#322038" stroke-width="5"/>
+    <path d="M-141 245Q-5 300 127 258L111 282Q-23 317-127 274Z" fill="#cd1734"/>
+    <path d="M-147 223Q-36 285 139 240L135 251Q-13 299-143 234ZM-123 284Q-26 323 107 290L100 298Q-26 330-119 292Z" fill="#ffc44a" stroke-width="2"/>
+    <circle cx="-87" cy="273.22" r="9" fill="#ffc44a" stroke-width="2.5"/><circle cx="-87" cy="273.22" r="5" fill="#1b1136" stroke="none"/><circle cx="-56" cy="280.32" r="9" fill="#ffc44a" stroke-width="2.5"/><circle cx="-56" cy="280.32" r="5" fill="#1b1136" stroke="none"/><circle cx="-25" cy="284.58" r="9" fill="#ffc44a" stroke-width="2.5"/><circle cx="-25" cy="284.58" r="5" fill="#1b1136" stroke="none"/><circle cx="6" cy="286" r="9" fill="#ffc44a" stroke-width="2.5"/><circle cx="6" cy="286" r="5" fill="#1b1136" stroke="none"/><circle cx="37" cy="284.58" r="9" fill="#ffc44a" stroke-width="2.5"/><circle cx="37" cy="284.58" r="5" fill="#1b1136" stroke="none"/><circle cx="68" cy="280.32" r="9" fill="#ffc44a" stroke-width="2.5"/><circle cx="68" cy="280.32" r="5" fill="#1b1136" stroke="none"/><circle cx="99" cy="273.22" r="9" fill="#ffc44a" stroke-width="2.5"/><circle cx="99" cy="273.22" r="5" fill="#1b1136" stroke="none"/>
+    <g transform="translate(-130 215) rotate(4)">
+      <path d="M-23 3L-36-55L3-28L48-58L35-7L50 19L33 21L39 32L14 44L-9 37L-39 7Z" fill="#ff6a25"/>
+      <path d="M-20-14L-28-40L-9-24M10-18L36-43L26-13" fill="#572039" stroke-width="2"/>
+      <path d="M-39 7L-17-9L3 4L31-5L47 14L27 15L35 26L10 39L-11 28Z" fill="#fff1dc" stroke="none"/>
+      <path d="M-14 0L-42 7Q-22 32 5 19M-9-7L14-14Q6 6-9-7Z" fill="#ffce39"/>
+      <path d="M-47 7L-31 6L-37 15Z" fill="#1b1136"/>
+      <path d="M-17 19Q-1 23 10 13" fill="none" stroke-width="2"/>
+    </g>
+  </g></g>
+  <g text-anchor="middle" font-size="17" font-weight="600">
+  <path d="M264 184V202" stroke="#2456b7" opacity=".4" stroke-dasharray="3 4"/>
+    <circle cx="264" cy="179" r="5" stroke="#2456b7" stroke-width="2.5" fill="#edfbff"/>
+    <text class="large" x="264" y="166">42</text>
+    <text class="large" x="264" y="235">Jan</text>
 
-  <!-- Language list -->
-  
-  <rect x="588" y="104" width="8" height="8" rx="2" fill="#3178C6" />
-  <text x="604" y="112" class="sans" font-size="12" font-weight="500" fill="#0F172A">TypeScript</text>
-  <text x="868" y="112" text-anchor="end" class="mono" font-size="11.5" fill="#475569">60.3%</text>
-  <rect x="588" y="126" width="8" height="8" rx="2" fill="#EAB308" />
-  <text x="604" y="134" class="sans" font-size="12" font-weight="500" fill="#0F172A">JavaScript</text>
-  <text x="868" y="134" text-anchor="end" class="mono" font-size="11.5" fill="#475569">24.2%</text>
-  <rect x="588" y="148" width="8" height="8" rx="2" fill="#0175C2" />
-  <text x="604" y="156" class="sans" font-size="12" font-weight="500" fill="#0F172A">Dart</text>
-  <text x="868" y="156" text-anchor="end" class="mono" font-size="11.5" fill="#475569">5.8%</text>
-  <rect x="588" y="170" width="8" height="8" rx="2" fill="#0EA5E9" />
-  <text x="604" y="178" class="sans" font-size="12" font-weight="500" fill="#0F172A">CSS</text>
-  <text x="868" y="178" text-anchor="end" class="mono" font-size="11.5" fill="#475569">5.4%</text>
-  <rect x="588" y="192" width="8" height="8" rx="2" fill="#3776AB" />
-  <text x="604" y="200" class="sans" font-size="12" font-weight="500" fill="#0F172A">Python</text>
-  <text x="868" y="200" text-anchor="end" class="mono" font-size="11.5" fill="#475569">2.1%</text>
+
+  <path d="M318 158V202" stroke="#2456b7" opacity=".4" stroke-dasharray="3 4"/>
+    <circle cx="318" cy="153" r="5" stroke="#2456b7" stroke-width="2.5" fill="#edfbff"/>
+    <text class="large" x="318" y="140">106</text>
+    <text class="large" x="318" y="235">Feb</text>
+
+<text class="small" font-size="28" x="318" y="238">Feb</text>
+  <path d="M372 153V202" stroke="#2456b7" opacity=".4" stroke-dasharray="3 4"/>
+    <circle cx="372" cy="148" r="5" stroke="#2456b7" stroke-width="2.5" fill="#edfbff"/>
+    <text class="large" x="372" y="135">118</text>
+    <text class="large" x="372" y="235">Mar</text>
+
+
+  <path d="M426 184V202" stroke="#2456b7" opacity=".4" stroke-dasharray="3 4"/>
+    <circle cx="426" cy="179" r="5" stroke="#2456b7" stroke-width="2.5" fill="#edfbff"/>
+    <text class="large" x="426" y="166">41</text>
+    <text class="large" x="426" y="235">Apr</text>
+
+<text class="small" font-size="28" x="426" y="238">Apr</text>
+  <path d="M480 193V202" stroke="#2456b7" opacity=".4" stroke-dasharray="3 4"/>
+    <circle cx="480" cy="188" r="5" stroke="#2456b7" stroke-width="2.5" fill="#edfbff"/>
+    <text class="large" x="480" y="175">19</text>
+    <text class="large" x="480" y="235">May</text>
+
+
+  <path d="M534 158V202" stroke="#2456b7" opacity=".4" stroke-dasharray="3 4"/>
+    <circle cx="534" cy="153" r="5" stroke="#2456b7" stroke-width="2.5" fill="#edfbff"/>
+    <text class="large" x="534" y="140">106</text>
+    <text class="large" x="534" y="235">Jun</text>
+
+<text class="small" font-size="28" x="534" y="238">Jun</text>
+  <path d="M588 136V202" stroke="#2456b7" opacity=".4" stroke-dasharray="3 4"/>
+    <circle cx="588" cy="131" r="5" stroke="#2456b7" stroke-width="2.5" fill="#edfbff"/>
+    <text class="large" x="588" y="118">159</text>
+    <text class="large" x="588" y="235">Jul</text>
+
+
+  <path d="M642 166V202" stroke="#2456b7" opacity=".4" stroke-dasharray="3 4"/>
+    <circle cx="642" cy="161" r="5" stroke="#2456b7" stroke-width="2.5" fill="#edfbff"/>
+    <text class="large" x="642" y="148">85</text>
+    <text class="large" x="642" y="235">Aug</text>
+
+<text class="small" font-size="28" x="642" y="238">Aug</text>
+  <path d="M696 179V202" stroke="#2456b7" opacity=".4" stroke-dasharray="3 4"/>
+    <circle cx="696" cy="174" r="5" stroke="#2456b7" stroke-width="2.5" fill="#edfbff"/>
+    <text class="large" x="696" y="161">53</text>
+    <text class="large" x="696" y="235">Sep</text>
+
+
+  <path d="M750 179V202" stroke="#2456b7" opacity=".4" stroke-dasharray="3 4"/>
+    <circle cx="750" cy="174" r="5" stroke="#2456b7" stroke-width="2.5" fill="#edfbff"/>
+    <text class="large" x="750" y="161">55</text>
+    <text class="large" x="750" y="235">Oct</text>
+
+<text class="small" font-size="28" x="750" y="238">Oct</text>
+  <path d="M804 155V202" stroke="#2456b7" opacity=".4" stroke-dasharray="3 4"/>
+    <circle cx="804" cy="150" r="5" stroke="#2456b7" stroke-width="2.5" fill="#edfbff"/>
+    <text class="large" x="804" y="137">114</text>
+    <text class="large" x="804" y="235">Nov</text>
+
+
+  <path d="M858 105V202" stroke="#2456b7" opacity=".4" stroke-dasharray="3 4"/>
+    <circle cx="858" cy="100" r="5" stroke="#2456b7" stroke-width="2.5" fill="#edfbff"/>
+    <text class="large" x="858" y="87">236</text>
+    <text class="large" x="858" y="235">Dec</text>
+<text class="small" font-size="28" x="858" y="88">236</text>
+<text class="small" font-size="28" x="858" y="238">Dec</text>
+  </g>
+</g>
 </svg>

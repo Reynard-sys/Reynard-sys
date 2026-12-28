@@ -9,6 +9,7 @@ on:
       - main
     paths:
       - "scripts/generate-stats.mjs"
+      - "scripts/flagship.mjs"
       - ".github/workflows/update-stats.yml"
 
 permissions:
@@ -26,7 +27,7 @@ jobs:
         with:
           node-version: "22"
 
-      - name: Generate Dark & Light Stats SVGs
+      - name: Draw both themes of the contribution chart
         run: node scripts/generate-stats.mjs
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
@@ -37,6 +38,6 @@ jobs:
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add assets/stats-dark.svg assets/stats-light.svg
           if ! git diff --cached --quiet; then
-            git commit -m "chore(stats): refresh contribution and language SVGs"
+            git commit -m "chore(stats): update the monthly contribution chart"
             git push
           fi
