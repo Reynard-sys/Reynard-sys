@@ -80,4 +80,4 @@ ${i%2?`<text class="small" font-size="28" x="${x}" y="238">${labels[i]}</text>`:
 </g>
 </svg>\n`;
 }
-for (const mode of ["dark","light"]) writeFileSync(`assets/stats-${mode}.svg`,chart(mode==="dark"));
+for (const mode of ["dark","light"]) writeFileSync(`assets/voyage-${mode}.svg`,chart(mode==="dark"));

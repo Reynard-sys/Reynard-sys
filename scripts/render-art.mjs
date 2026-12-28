@@ -87,9 +87,9 @@ function horizon(night) {
         <text y="42" fill="${night?'#893fce':'#7439d7'}" stroke="${ink}" stroke-width="17">Reynard</text>
         <text y="32" fill="${title}" stroke="${ink}" stroke-width="13">Reynard</text>
       </g>
-      <path d="M-215 80H223L204 125H-234Z" fill="${ink}"/>
-      <path d="M-220 80H-228L-247 125H-239ZM228 80H236L217 125H209Z" fill="${night?gold:'#6d28d9'}"/>
-      <text y="112" fill="white" font-family="Bricolage Grotesque" font-size="32" font-weight="800" letter-spacing=".2">Full-stack &amp; AI engineer</text>
+      <path d="M-242 80H257L238 125H-261Z" fill="${ink}"/>
+      <path d="M-247 80H-255L-274 125H-266ZM262 80H270L251 125H243Z" fill="${night?gold:'#6d28d9'}"/>
+      <text y="112" fill="white" font-family="Bricolage Grotesque" font-size="32" font-weight="800" textLength="440" lengthAdjust="spacingAndGlyphs">Fullstack &amp; AI Native Engineer</text>
     </g>`;
 }
 
@@ -197,7 +197,7 @@ async function main() {
       } finally { fs.unlinkSync(temp); }
     }
     for (const args of posters) await draw(args[0].toLowerCase().replaceAll(" ","-"),310,334,poster(...args));
-    for (const mode of ["light","dark"]) await draw("flagship-"+mode,1000,380,horizon(mode==="dark"));
+    for (const mode of ["light","dark"]) await draw("reynard-"+mode,1000,380,horizon(mode==="dark"));
   } finally { await browser.close(); }
 }
 await main();

@@ -36,7 +36,7 @@ jobs:
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add assets/stats-dark.svg assets/stats-light.svg
+          git add assets/voyage-dark.svg assets/voyage-light.svg
           if ! git diff --cached --quiet; then
             git commit -m "chore(stats): update the monthly contribution chart"
             git push

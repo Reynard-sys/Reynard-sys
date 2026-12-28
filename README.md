@@ -1,9 +1,9 @@
 <p align="center">
   <a href="https://reynard-dev.vercel.app/">
     <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="./assets/flagship-dark.webp">
-      <source media="(prefers-color-scheme: light)" srcset="./assets/flagship-light.webp">
-      <img src="./assets/flagship-light.webp" width="100%" alt="Reynard John Rabanal, full-stack and AI engineer. Visit my portfolio.">
+      <source media="(prefers-color-scheme: dark)" srcset="./assets/reynard-dark.webp">
+      <source media="(prefers-color-scheme: light)" srcset="./assets/reynard-light.webp">
+      <img src="./assets/reynard-light.webp" width="100%" alt="Reynard John Rabanal, Fullstack &amp; AI Native Engineer. Visit my portfolio.">
     </picture>
   </a>
 </p>
@@ -14,7 +14,7 @@
   <a href="mailto:reynard.john.rabanal@gmail.com"><strong>Email me</strong></a>
 </p>
 
-I'm **Reynard John Rabanal**, a full-stack and AI engineer based in Manila. I study IT at **PUP Manila** and build interfaces with [GDG on Campus PUP](https://github.com/gdg-pup-webdev/gdg-pup-platform).
+I'm **Reynard John Rabanal**, a **Fullstack & AI Native Engineer** based in Manila. I study IT at **PUP Manila** and build interfaces with [GDG on Campus PUP](https://github.com/gdg-pup-webdev/gdg-pup-platform).
 
 One problem I’ve enjoyed solving is how to get photos from an event booth onto guests’ phones when the venue has no internet.
 
@@ -49,13 +49,13 @@ I work mostly in **TypeScript, React, and Next.js**, with **PostgreSQL** for dat
 
 <p align="center">
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/stats-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="./assets/stats-light.svg">
-  <img width="100%" src="./assets/stats-light.svg" alt="Monthly GitHub contributions through the current month. The fox flagship marks the busiest month.">
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/voyage-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="./assets/voyage-light.svg">
+  <img width="100%" src="./assets/voyage-light.svg" alt="Monthly GitHub contributions through the current month. The fox flagship marks the busiest month.">
 </picture>
 </p>
 
 <p align="center">
-  <strong>Open to full-stack and frontend roles</strong><br>
+  <strong>Open to fullstack and frontend roles</strong><br>
   <a href="mailto:reynard.john.rabanal@gmail.com">reynard.john.rabanal@gmail.com</a>
 </p>
