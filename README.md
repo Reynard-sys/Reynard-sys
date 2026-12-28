@@ -1,9 +1,9 @@
 <p align="center">
   <a href="https://reynard-dev.vercel.app/">
     <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="./assets/cover-dark.webp">
-      <source media="(prefers-color-scheme: light)" srcset="./assets/cover-light.webp">
-      <img src="./assets/cover-light.webp" width="100%" alt="Reynard John Rabanal, full-stack and AI engineer. Visit my portfolio.">
+      <source media="(prefers-color-scheme: dark)" srcset="./assets/flagship-dark.webp">
+      <source media="(prefers-color-scheme: light)" srcset="./assets/flagship-light.webp">
+      <img src="./assets/flagship-light.webp" width="100%" alt="Reynard John Rabanal, full-stack and AI engineer. Visit my portfolio.">
     </picture>
   </a>
 </p>

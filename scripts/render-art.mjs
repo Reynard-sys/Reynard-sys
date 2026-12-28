@@ -18,7 +18,7 @@ const fonts = [...css.matchAll(/@font-face\{[^}]*unicode-range:u\+00\?\?[^}]*\}/
   .map(([face]) => face.replace(/url\(([^)]+)\)/, (_, url) =>
     'url(data:font/woff2;base64,' + fs.readFileSync(root + url.replace('/_next/', '/.next/')).toString('base64') + ')')).join("");
 if (!fonts.includes("Dela Gothic One")) throw Error("Build the portfolio to get the display font.");
-const asset = name => pathToFileURL(path.join(root, "public/arcade/king", name));
+const asset = name => pathToFileURL(path.join(root, "public/images/player-one", name));
 const ink = "#1b1136";
 const repeat = (n, fn) => Array.from({ length:n }, (_, i) => fn(i)).join("");
 const star = (x,y,s,c) => `<path transform="translate(${x} ${y}) scale(${s})" d="M0-1 Q.07-.05 .8 0 Q.07 .05 0 1 Q-.07 .05-.8 0 Q-.07-.05 0-1" fill="${c}" stroke="none"/>`;
@@ -28,13 +28,10 @@ function rays(x,y,n,fill) {
     `<path d="M0 0L-37 -1400H${i%3===0?170:65}Z" transform="rotate(${i*360/n})"/>`) + '</g>';
 }
 
-function captain(night) {
+function skullEmblem() {
   return `<g transform="translate(0 -94)" stroke="${ink}" stroke-width="4" fill="#ffca55">
     ${[-1,1].map(k=>`<path transform="scale(${k} 1)" d="M42-8L121-18L110-7L64 0L100-2L90 7L62 8L80 13L67 20H44Z"/>`).join("")}
-    <circle r="60"/><circle r="52" fill="none"/>
-    ${repeat(12,i=>`<circle cy="56" r="1.8" stroke="none" fill="${ink}" transform="rotate(${i*30})"/>`)}
-    <clipPath id="port"><circle r="51"/></clipPath>
-    <image href="${asset('reynard'+(night?'-duel':'')+'.webp')}" x="-51" y="-51" width="102" height="102" clip-path="url(#port)"/>
+    <image href="${asset('skull.webp')}" x="-67" y="-63" width="134" height="126"/>
   </g>`;
 }
 function horizon(night) {
@@ -85,7 +82,7 @@ function horizon(night) {
     </g>
     ${[[58,145,19],[99,224,10],[571,205,16],[619,118,23],[640,97,9],[917,60,15],[967,174,21],[171,55,14],[416,81,11]].map(([x,y,s],i)=>star(x,y,s,i%2?'white':night?gold:ink)).join('')}
     <g transform="translate(316 166) rotate(-4)" text-anchor="middle">
-      ${captain(night)}
+      ${skullEmblem()}
       <g font-family="Dela Gothic One" font-size="96" letter-spacing="-2.5" stroke-linejoin="round" paint-order="stroke">
         <text y="42" fill="${night?'#893fce':'#7439d7'}" stroke="${ink}" stroke-width="17">Reynard</text>
         <text y="32" fill="${title}" stroke="${ink}" stroke-width="13">Reynard</text>
@@ -200,7 +197,7 @@ async function main() {
       } finally { fs.unlinkSync(temp); }
     }
     for (const args of posters) await draw(args[0].toLowerCase().replaceAll(" ","-"),310,334,poster(...args));
-    for (const mode of ["light","dark"]) await draw("cover-"+mode,1000,380,horizon(mode==="dark"));
+    for (const mode of ["light","dark"]) await draw("flagship-"+mode,1000,380,horizon(mode==="dark"));
   } finally { await browser.close(); }
 }
 await main();
