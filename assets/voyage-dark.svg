@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 260" width="900" height="260" role="img" aria-labelledby="title desc">
-<title id="title">Monthly GitHub contributions through Dec 29, 2026</title>
-<desc id="desc">1,158 contributions on 176 days. Jan 42, Feb 106, Mar 118, Apr 41, May 19, Jun 106, Jul 159, Aug 85, Sep 53, Oct 55, Nov 114, Dec 260.</desc>
+<title id="title">Monthly GitHub contributions through Dec 30, 2026</title>
+<desc id="desc">1,181 contributions on 176 days. Jan 42, Feb 106, Mar 118, Apr 41, May 19, Jun 106, Jul 159, Aug 85, Sep 53, Oct 55, Nov 114, Dec 283.</desc>
 <style>
   .small{display:none}
   @media(max-width:600px){.small{display:inline}.large{display:none}}
@@ -8,21 +8,21 @@
 <rect width="900" height="260" rx="14" fill="#1e123c"/>
 <g fill="#fcf5ff" font-family="system-ui, sans-serif">
   <g class="large">
-    <text x="24" y="65" font-size="48" font-weight="800">1,158</text>
+    <text x="24" y="65" font-size="48" font-weight="800">1,181</text>
     <text x="25" y="93" font-size="22">Contributions</text>
     <text x="24" y="159" font-size="48" font-weight="800">176</text>
     <text x="25" y="187" font-size="22">Active days</text>
-    <text x="25" y="235" font-size="17">As of Dec 29, 2026</text>
+    <text x="25" y="235" font-size="17">As of Dec 30, 2026</text>
   </g>
   <g class="small">
-    <text x="22" y="76" font-size="65" font-weight="800">1,158</text>
+    <text x="22" y="76" font-size="65" font-weight="800">1,181</text>
     <text x="22" y="112" font-size="28" font-weight="600">Contributions</text>
     <text x="22" y="196" font-size="65" font-weight="800">176</text>
     <text x="22" y="232" font-size="28" font-weight="600">Active days</text>
   </g>
   <path d="M227 22V236" stroke="#d3aeff" opacity=".35"/>
-  <path d="M264 180C291 180 291 157 318 157C345 157 345 152 372 152C399 152 399 181 426 181C453 181 453 189 480 189C507 189 507 157 534 157C561 157 561 137 588 137C615 137 615 165 642 165C669 165 669 176 696 176C723 176 723 176 750 176C777 176 777 154 804 154C831 154 831 100 858 100V202H264Z" fill="#703dc3" opacity=".8"/>
-  <path d="M264 180C291 180 291 157 318 157C345 157 345 152 372 152C399 152 399 181 426 181C453 181 453 189 480 189C507 189 507 157 534 157C561 157 561 137 588 137C615 137 615 165 642 165C669 165 669 176 696 176C723 176 723 176 750 176C777 176 777 154 804 154C831 154 831 100 858 100" fill="none" stroke="#d3aeff" stroke-width="3.5"/>
+  <path d="M264 182C291 182 291 160 318 160C345 160 345 156 372 156C399 156 399 182 426 182C453 182 453 190 480 190C507 190 507 160 534 160C561 160 561 142 588 142C615 142 615 167 642 167C669 167 669 178 696 178C723 178 723 177 750 177C777 177 777 157 804 157C831 157 831 100 858 100V202H264Z" fill="#703dc3" opacity=".8"/>
+  <path d="M264 182C291 182 291 160 318 160C345 160 345 156 372 156C399 156 399 182 426 182C453 182 453 190 480 190C507 190 507 160 534 160C561 160 561 142 588 142C615 142 615 167 642 167C669 167 669 178 696 178C723 178 723 177 750 177C777 177 777 157 804 157C831 157 831 100 858 100" fill="none" stroke="#d3aeff" stroke-width="3.5"/>
   <g transform="translate(858 8) scale(.16)"><g transform="rotate(-7 0 240)" stroke="#1b1136" stroke-width="3.6" stroke-linejoin="round" stroke-linecap="round">
     <path d="M-151 245L-83 102L0 48L101 116L161 249M-92 251L0 50L119 258M-11 260L105 122L143 254M-83 100L38 268" fill="none" stroke-width="2.4"/>
     <path d="M0 68V8" stroke-width="6"/><circle cy="8" r="5" fill="#ffc44a"/>
@@ -98,77 +98,77 @@
     </g>
   </g></g>
   <g text-anchor="middle" font-size="17" font-weight="600">
-  <path d="M264 185V202" stroke="#d3aeff" opacity=".4" stroke-dasharray="3 4"/>
-    <circle cx="264" cy="180" r="5" stroke="#d3aeff" stroke-width="2.5" fill="#1e123c"/>
-    <text class="large" x="264" y="167">42</text>
+  <path d="M264 187V202" stroke="#d3aeff" opacity=".4" stroke-dasharray="3 4"/>
+    <circle cx="264" cy="182" r="5" stroke="#d3aeff" stroke-width="2.5" fill="#1e123c"/>
+    <text class="large" x="264" y="169">42</text>
     <text class="large" x="264" y="235">Jan</text>
 
 
-  <path d="M318 162V202" stroke="#d3aeff" opacity=".4" stroke-dasharray="3 4"/>
-    <circle cx="318" cy="157" r="5" stroke="#d3aeff" stroke-width="2.5" fill="#1e123c"/>
-    <text class="large" x="318" y="144">106</text>
+  <path d="M318 165V202" stroke="#d3aeff" opacity=".4" stroke-dasharray="3 4"/>
+    <circle cx="318" cy="160" r="5" stroke="#d3aeff" stroke-width="2.5" fill="#1e123c"/>
+    <text class="large" x="318" y="147">106</text>
     <text class="large" x="318" y="235">Feb</text>
 
 <text class="small" font-size="28" x="318" y="238">Feb</text>
-  <path d="M372 157V202" stroke="#d3aeff" opacity=".4" stroke-dasharray="3 4"/>
-    <circle cx="372" cy="152" r="5" stroke="#d3aeff" stroke-width="2.5" fill="#1e123c"/>
-    <text class="large" x="372" y="139">118</text>
+  <path d="M372 161V202" stroke="#d3aeff" opacity=".4" stroke-dasharray="3 4"/>
+    <circle cx="372" cy="156" r="5" stroke="#d3aeff" stroke-width="2.5" fill="#1e123c"/>
+    <text class="large" x="372" y="143">118</text>
     <text class="large" x="372" y="235">Mar</text>
 
 
-  <path d="M426 186V202" stroke="#d3aeff" opacity=".4" stroke-dasharray="3 4"/>
-    <circle cx="426" cy="181" r="5" stroke="#d3aeff" stroke-width="2.5" fill="#1e123c"/>
-    <text class="large" x="426" y="168">41</text>
+  <path d="M426 187V202" stroke="#d3aeff" opacity=".4" stroke-dasharray="3 4"/>
+    <circle cx="426" cy="182" r="5" stroke="#d3aeff" stroke-width="2.5" fill="#1e123c"/>
+    <text class="large" x="426" y="169">41</text>
     <text class="large" x="426" y="235">Apr</text>
 
 <text class="small" font-size="28" x="426" y="238">Apr</text>
-  <path d="M480 194V202" stroke="#d3aeff" opacity=".4" stroke-dasharray="3 4"/>
-    <circle cx="480" cy="189" r="5" stroke="#d3aeff" stroke-width="2.5" fill="#1e123c"/>
-    <text class="large" x="480" y="176">19</text>
+  <path d="M480 195V202" stroke="#d3aeff" opacity=".4" stroke-dasharray="3 4"/>
+    <circle cx="480" cy="190" r="5" stroke="#d3aeff" stroke-width="2.5" fill="#1e123c"/>
+    <text class="large" x="480" y="177">19</text>
     <text class="large" x="480" y="235">May</text>
 
 
-  <path d="M534 162V202" stroke="#d3aeff" opacity=".4" stroke-dasharray="3 4"/>
-    <circle cx="534" cy="157" r="5" stroke="#d3aeff" stroke-width="2.5" fill="#1e123c"/>
-    <text class="large" x="534" y="144">106</text>
+  <path d="M534 165V202" stroke="#d3aeff" opacity=".4" stroke-dasharray="3 4"/>
+    <circle cx="534" cy="160" r="5" stroke="#d3aeff" stroke-width="2.5" fill="#1e123c"/>
+    <text class="large" x="534" y="147">106</text>
     <text class="large" x="534" y="235">Jun</text>
 
 <text class="small" font-size="28" x="534" y="238">Jun</text>
-  <path d="M588 142V202" stroke="#d3aeff" opacity=".4" stroke-dasharray="3 4"/>
-    <circle cx="588" cy="137" r="5" stroke="#d3aeff" stroke-width="2.5" fill="#1e123c"/>
-    <text class="large" x="588" y="124">159</text>
+  <path d="M588 147V202" stroke="#d3aeff" opacity=".4" stroke-dasharray="3 4"/>
+    <circle cx="588" cy="142" r="5" stroke="#d3aeff" stroke-width="2.5" fill="#1e123c"/>
+    <text class="large" x="588" y="129">159</text>
     <text class="large" x="588" y="235">Jul</text>
 
 
-  <path d="M642 170V202" stroke="#d3aeff" opacity=".4" stroke-dasharray="3 4"/>
-    <circle cx="642" cy="165" r="5" stroke="#d3aeff" stroke-width="2.5" fill="#1e123c"/>
-    <text class="large" x="642" y="152">85</text>
+  <path d="M642 172V202" stroke="#d3aeff" opacity=".4" stroke-dasharray="3 4"/>
+    <circle cx="642" cy="167" r="5" stroke="#d3aeff" stroke-width="2.5" fill="#1e123c"/>
+    <text class="large" x="642" y="154">85</text>
     <text class="large" x="642" y="235">Aug</text>
 
 <text class="small" font-size="28" x="642" y="238">Aug</text>
-  <path d="M696 181V202" stroke="#d3aeff" opacity=".4" stroke-dasharray="3 4"/>
-    <circle cx="696" cy="176" r="5" stroke="#d3aeff" stroke-width="2.5" fill="#1e123c"/>
-    <text class="large" x="696" y="163">53</text>
+  <path d="M696 183V202" stroke="#d3aeff" opacity=".4" stroke-dasharray="3 4"/>
+    <circle cx="696" cy="178" r="5" stroke="#d3aeff" stroke-width="2.5" fill="#1e123c"/>
+    <text class="large" x="696" y="165">53</text>
     <text class="large" x="696" y="235">Sep</text>
 
 
-  <path d="M750 181V202" stroke="#d3aeff" opacity=".4" stroke-dasharray="3 4"/>
-    <circle cx="750" cy="176" r="5" stroke="#d3aeff" stroke-width="2.5" fill="#1e123c"/>
-    <text class="large" x="750" y="163">55</text>
+  <path d="M750 182V202" stroke="#d3aeff" opacity=".4" stroke-dasharray="3 4"/>
+    <circle cx="750" cy="177" r="5" stroke="#d3aeff" stroke-width="2.5" fill="#1e123c"/>
+    <text class="large" x="750" y="164">55</text>
     <text class="large" x="750" y="235">Oct</text>
 
 <text class="small" font-size="28" x="750" y="238">Oct</text>
-  <path d="M804 159V202" stroke="#d3aeff" opacity=".4" stroke-dasharray="3 4"/>
-    <circle cx="804" cy="154" r="5" stroke="#d3aeff" stroke-width="2.5" fill="#1e123c"/>
-    <text class="large" x="804" y="141">114</text>
+  <path d="M804 162V202" stroke="#d3aeff" opacity=".4" stroke-dasharray="3 4"/>
+    <circle cx="804" cy="157" r="5" stroke="#d3aeff" stroke-width="2.5" fill="#1e123c"/>
+    <text class="large" x="804" y="144">114</text>
     <text class="large" x="804" y="235">Nov</text>
 
 
   <path d="M858 105V202" stroke="#d3aeff" opacity=".4" stroke-dasharray="3 4"/>
     <circle cx="858" cy="100" r="5" stroke="#d3aeff" stroke-width="2.5" fill="#1e123c"/>
-    <text class="large" x="858" y="87">260</text>
+    <text class="large" x="858" y="87">283</text>
     <text class="large" x="858" y="235">Dec</text>
-<text class="small" font-size="28" x="858" y="88">260</text>
+<text class="small" font-size="28" x="858" y="88">283</text>
 <text class="small" font-size="28" x="858" y="238">Dec</text>
   </g>
 </g>
