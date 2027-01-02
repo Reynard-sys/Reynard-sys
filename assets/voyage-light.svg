@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 260" width="900" height="260" role="img" aria-labelledby="title desc">
-<title id="title">Monthly GitHub contributions through Jan 1, 2027</title>
-<desc id="desc">1,140 contributions on 167 days. Feb 106, Mar 118, Apr 41, May 19, Jun 106, Jul 159, Aug 85, Sep 53, Oct 55, Nov 114, Dec 284, Jan 0.</desc>
+<title id="title">Monthly GitHub contributions through Jan 2, 2027</title>
+<desc id="desc">1,141 contributions on 168 days. Feb 106, Mar 118, Apr 41, May 19, Jun 106, Jul 159, Aug 85, Sep 53, Oct 55, Nov 114, Dec 284, Jan 1.</desc>
 <style>
   .small{display:none}
   @media(max-width:600px){.small{display:inline}.large{display:none}}
@@ -8,16 +8,16 @@
 <rect width="900" height="260" rx="14" fill="#edfbff"/>
 <g fill="#1b1136" font-family="system-ui, sans-serif">
   <g class="large">
-    <text x="24" y="65" font-size="48" font-weight="800">1,140</text>
+    <text x="24" y="65" font-size="48" font-weight="800">1,141</text>
     <text x="25" y="93" font-size="22">Contributions</text>
-    <text x="24" y="159" font-size="48" font-weight="800">167</text>
+    <text x="24" y="159" font-size="48" font-weight="800">168</text>
     <text x="25" y="187" font-size="22">Active days</text>
-    <text x="25" y="235" font-size="17">As of Jan 1, 2027</text>
+    <text x="25" y="235" font-size="17">As of Jan 2, 2027</text>
   </g>
   <g class="small">
-    <text x="22" y="76" font-size="65" font-weight="800">1,140</text>
+    <text x="22" y="76" font-size="65" font-weight="800">1,141</text>
     <text x="22" y="112" font-size="28" font-weight="600">Contributions</text>
-    <text x="22" y="196" font-size="65" font-weight="800">167</text>
+    <text x="22" y="196" font-size="65" font-weight="800">168</text>
     <text x="22" y="232" font-size="28" font-weight="600">Active days</text>
   </g>
   <path d="M227 22V236" stroke="#2456b7" opacity=".35"/>
@@ -166,7 +166,7 @@
 
   <path d="M858 201V202" stroke="#2456b7" opacity=".4" stroke-dasharray="3 4"/>
     <circle cx="858" cy="196" r="5" stroke="#2456b7" stroke-width="2.5" fill="#edfbff"/>
-    <text class="large" x="858" y="183">0</text>
+    <text class="large" x="858" y="183">1</text>
     <text class="large" x="858" y="235">Jan</text>
 
 <text class="small" font-size="28" x="858" y="238">Jan</text>
